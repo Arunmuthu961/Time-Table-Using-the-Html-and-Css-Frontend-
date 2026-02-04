@@ -1,0 +1,25 @@
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-family: Arial,sans-serif;
+        text-align: center;
+    }
+    th, td {
+        border: 2px solid #2c3e50;
+        padding: 12px;
+    }
+    tr:first-child th {
+        background-color: #B0C4DE;
+        color: black;
+        font-size: 18px;
+    }
+    tr th:first-child {
+        background-color: #FFBE98;
+        color: #2c3e50;
+        font-weight: bold;
+    }
+    td[rowspan="6"] {
+        background-color: #E6E6FA;
+        font-weight: bold;
+        color: #d63031;
+    }
